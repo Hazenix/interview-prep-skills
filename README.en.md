@@ -75,7 +75,7 @@ Focus on this resume bullet: I added Redis caching to a product details service 
 
 ## Contributing
 
-Questions, follow-ups, fixes, and examples are welcome. Include a fictional or sanitized example that shows the behavior you want to improve. [Contribution guide in Chinese](CONTRIBUTING.md)
+Questions, follow-ups, fixes, and examples are welcome. Include a fictional or sanitized example that shows the behavior you want to improve. [Contribution guide](CONTRIBUTING.en.md) · [Guide in Chinese](CONTRIBUTING.md)
 
 ## License
 

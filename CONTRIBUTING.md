@@ -1,5 +1,7 @@
 # 贡献指南
 
+[English](CONTRIBUTING.en.md)
+
 欢迎改进题目和追问、修正技术错误，或补充能帮助读者试用的示例。遇到问题时，可以先[提交 Issue](https://github.com/Hazenix/interview-prep-skills/issues/new)，附上 skill 名称、输入、实际输出和预期输出。请用虚构或脱敏材料复现。
 
 ## 改哪儿
