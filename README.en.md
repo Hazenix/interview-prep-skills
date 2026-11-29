@@ -40,7 +40,7 @@ Keep just the directory you need if you want to install a single skill.
 The draft labels estimates and explains how to verify them. By default, the Markdown document is saved under `./resume/` in your working directory.
 
 ```text
-Use resume-bullets to draft Chinese resume bullets from the code and README in ./task-dashboard. Focus on the impact of retries and batch imports in this personal project.
+Use resume-bullets to draft resume bullets from the code and README in ./task-dashboard. Focus on the impact of retries and batch imports in this personal project.
 ```
 
 [See a resume bullet example in Chinese](docs/examples.md#简历条目打磨)
