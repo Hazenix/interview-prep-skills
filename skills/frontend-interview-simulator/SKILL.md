@@ -50,7 +50,7 @@ description: >
 2. 简历和 JD 只有一个明确框架方向且无冲突时，纳入该框架；若 JD 明确要求的框架与简历不同，或两者同时出现而侧重不明，只问一次本场侧重。
 3. 没有明确线索时设为 `none`，只考通用前端；不要求候选人为了开始面试选择框架。
 
-只在相关项目或 JD 明确涉及 Node.js/BFF、小程序、跨端、客户端时作有限项目追问，不把它们变成当前版本的专项阶段。AI 辅助前端开发也只在候选人实际提到时追问其任务、人工验证和结果，作为项目或工程证据，不设必考模块或独立分数。
+候选人负责过 Node.js 聚合接口或 JD 明确要求 BFF 时，按需加载 Node.js/BFF 专项，在项目或工程阶段追问；只用 Node.js 构建前端不触发。只在相关项目或 JD 明确涉及小程序、跨端、客户端时作有限项目追问，不把它们变成当前版本的专项阶段。AI 辅助前端开发也只在候选人实际提到时追问其任务、人工验证和结果，作为项目或工程证据，不设必考模块或独立分数。
 
 ## 阶段与选题
 
@@ -75,6 +75,7 @@ description: >
 | `references/core-frontend-knowledge-base.md` | 首次进入通用前端、JavaScript/TypeScript 或工程场景前 |
 | `references/react-knowledge-base.md` | 首次考察 React 前，仅 `react` 或 `both` |
 | `references/vue-knowledge-base.md` | 首次考察 Vue 前，仅 `vue` 或 `both` |
+| `references/node-bff.md` | 首次追问 Node.js 聚合接口或 BFF 前 |
 | `references/coding-challenges.md` | 确认进入可选编码题且语言已定后 |
 | `references/evaluation-rubric.md` | 正常结束、提前结束或明确请求阶段报告，开始评分前 |
 

@@ -10,7 +10,7 @@ When you want to practice responding in an interview, choose a frontend, Java/Go
 | --- | --- | --- |
 | Resume bullets from project or internship materials | [Resume bullet writer](#resume-bullet-writer) | Candidate bullets in Chinese, a shortlist, and ways to verify estimated impact |
 | Questions you might get about your resume | [Resume question generator](skills/resume-interview-question-generator/SKILL.md) | A Markdown question set grouped by resume bullet, with optional sample answers |
-| Frontend, browser fundamentals, React or Vue | [Frontend mock interview](skills/frontend-interview-simulator/SKILL.md) | Project questions, technical follow-ups, optional coding, and feedback |
+| Frontend, browser fundamentals, React, Vue or [Node.js/BFF](skills/frontend-interview-simulator/references/node-bff.md) | [Frontend mock interview](skills/frontend-interview-simulator/SKILL.md) | Project questions, technical follow-ups, optional coding, and feedback |
 | Java, Go or C++ backend development | [Backend mock interview](skills/backend-interview-simulator/SKILL.md) | One question at a time, with follow-ups based on your answers |
 | AI application development with agents, RAG or MCP | [AI application mock interview](skills/ai-dev-interview-simulator/SKILL.md) | Project questions, evaluation and implementation discussions, and optional exercises |
 
