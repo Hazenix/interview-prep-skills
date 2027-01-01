@@ -1,6 +1,6 @@
 # Node.js / BFF 项目追问
 
-仅用于候选人负责过 Node.js 聚合接口，或 JD 明确要求 BFF 的前端岗位。仅用 Node.js 跑构建工具不触发。先确认运行时和请求库；没有实际经历时明确以下是虚构场景。每轮只选一个问题，等回答后沿其决策继续。
+追问实际项目时，先确认 BFF 的运行时，再结合所用的请求库提问。不要默认 BFF 使用 Node.js。没有相关经历时，明确说明以下是虚构场景。每轮只选一个问题，等回答后沿其决策继续。
 
 ## 场景：订单详情首屏
 
@@ -18,5 +18,5 @@
 ## 判断边界
 
 - 如果候选人选择拆分请求，就追问拆分后的首屏依赖，不要求照搬并行聚合方案。避免重复考通用题库中的事件循环和 Promise 定义。
-- 先确认 Node.js 版本是否提供 [AbortSignal.timeout](https://nodejs.org/api/globals.html#static-method-abortsignaltimeoutdelay)，再核对请求库是否支持该信号。接受能解释资源清理的等效实现。参见 [Promise.allSettled 的完成条件](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Promise/allSettled)。
+- 仅在 Node.js 场景下，先确认所用版本是否提供 [AbortSignal.timeout](https://nodejs.org/api/globals.html#static-method-abortsignaltimeoutdelay)，再核对请求库是否支持该信号。接受能解释资源清理的等效实现。参见 [Promise.allSettled 的完成条件](https://developer.mozilla.org/zh-CN/docs/Web/JavaScript/Reference/Global_Objects/Promise/allSettled)。
 - 只将实际问答记入现有项目或工程评价，未追问的分支标记为未考察，不单独计分。
